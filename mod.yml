@@ -1,0 +1,8 @@
+title: Doblaje al castellano de Melody of Memory
+originalAuthor: Ecos del Doblaje
+description: Juega a Kingdom Hearts Melody of Memory con las voces, los vídeos y las texturas en castellano.
+game: khmom
+download:
+- KHMoM-Doblaje-*.zip
+- file: KHMoM-Canciones.zip
+  option: Canciones en castellano (5)
